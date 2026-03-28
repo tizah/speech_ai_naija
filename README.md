@@ -9,6 +9,16 @@ NaijaVoice is a web-based voice customer support bot that allows Nigerian users 
 3. **AI Response** from Gemini 2.0 Flash (with Nigerian cultural context)
 4. **Voice Reply** spoken back in your language via Google Cloud TTS
 
+<img width="868" height="513" alt="image" src="https://github.com/user-attachments/assets/62694a7f-1c99-4bba-80b1-9a7a5a3298a9" />
+
+
+   <img width="834" height="405" alt="image" src="https://github.com/user-attachments/assets/8fecbc6a-6b98-44ea-9351-45b70c76db3f" />
+
+
+   <img width="864" height="358" alt="image" src="https://github.com/user-attachments/assets/d816275c-d2cf-457b-a816-6f28b7e93ec9" />
+
+
+
 ## Tech Stack
 
 - **Frontend:** Next.js 14, TypeScript, Tailwind CSS, Zustand, TanStack Query
